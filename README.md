@@ -13,7 +13,7 @@ End-to-end data quality audit, unit economics, randomized experiment readout, de
 
 ---
 
-## "What You Built, in 3 Lines" *(≤ 600 chars — copy straight into submission form)*
+## "What You Built, in 3 Lines" 
 > Cleaned 340,249 raw rows into 316,981 delivered orders (fixing 3,702 post-norm duplicates, 102,224 UTC→IST timestamps, 13→4 city spellings, 900 test orders, and 10,005 refunds stamped +6h later) and answered all 12 SQL questions with zero pandas discrepancies. Found night loses −₹21.52/order (−₹6.32L total) driven by thin density in Hyderabad (−₹52.14) & Gurugram (−₹50.65), while free delivery's +14.85% lift collapsed to −0.03% by W16 (−₹12.48/user). Delivered a CFO memo, DiD halo check, 4-week forecast (+₹4.32L/4w swing), and public Streamlit dashboard with Ask-the-Data SQL.
 
 *(Character count: 582 characters)*
