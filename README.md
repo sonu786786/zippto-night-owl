@@ -6,9 +6,9 @@ End-to-end data quality audit, unit economics, randomized experiment readout, de
 
 ---
 
-## Live Links *(replace placeholders after deploying)*
-- **Live Dashboard (Streamlit Community Cloud, public, no login):** `https://YOUR-APP-NAME.streamlit.app`
-- **Full Report PDF (CFO Memo on Page 1):** [report/zippto_night_owl_report.pdf](report/zippto_night_owl_report.pdf)
+## Live Links
+- **Live Dashboard (Streamlit Community Cloud, public, no login):** https://zippto-night-owl-4xq85q5bsvpnrb9fjbqczv.streamlit.app/
+- **Full Report PDF (CFO Memo on Page 1):** [report/zippto_night_owl_report.pdf](https://github.com/sonu786786/zippto-night-owl/blob/main/report/zippto_night_owl_report.pdf)
 - **Dataset Overview (original):** [DATASET_README.md](DATASET_README.md) · [questions.md](questions.md)
 
 ---
