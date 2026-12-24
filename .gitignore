@@ -1,0 +1,16 @@
+# Raw large files (keep local; dashboard uses compact dashboard/data/ Parquet files)
+orders.csv
+data/clean/zippto.db
+data/clean/*.parquet
+
+# Python / OS / Streamlit caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
+
+# Temporary scratch
+report/_report_print.html

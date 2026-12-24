@@ -1,0 +1,93 @@
+{
+  "raw_rows": 340249,
+  "raw_status_counts": {
+    "DELIVERED": 321328,
+    "REFUNDED": 10128,
+    "CANCELLED": 8793
+  },
+  "duplicates": {
+    "exact_full_row_dups_naive": 1133,
+    "order_id_dups_removed_total": 3702,
+    "order_id_dups_removed_by_status": {
+      "DELIVERED": 3477,
+      "REFUNDED": 123,
+      "CANCELLED": 102
+    },
+    "order_id_dups_removed_by_test_status": {
+      "is_test=False|CANCELLED": 101,
+      "is_test=False|DELIVERED": 3461,
+      "is_test=False|REFUNDED": 123,
+      "is_test=True|CANCELLED": 1,
+      "is_test=True|DELIVERED": 16
+    },
+    "conflicting_fields_after_normalization": 0
+  },
+  "test_orders": {
+    "raw_rows": 917,
+    "deduped_unique_orders_removed": 900,
+    "deduped_by_status": {
+      "DELIVERED": 870,
+      "CANCELLED": 30
+    }
+  },
+  "utc_timestamps": {
+    "raw_utc_rows": 102224,
+    "raw_ist_rows": 238025,
+    "misclassified_day_to_night_if_naive": 8769,
+    "misclassified_night_to_day_if_naive": 3302,
+    "total_misclassified_if_naive": 12071,
+    "night_orders_ist_since_launch": 29343,
+    "night_orders_naive_since_launch": 23876
+  },
+  "city_spellings": {
+    "raw_non_canonical_rows": 102359,
+    "raw_distinct_spellings": 13,
+    "raw_breakdown": {
+      "Bengaluru": 80300,
+      "Mumbai": 72839,
+      "Gurugram": 42640,
+      "Hyderabad": 42111,
+      "Bombay": 15687,
+      "mumbai": 15577,
+      "bengaluru ": 11624,
+      "Bangalore": 11578,
+      "BLR": 11501,
+      "Gurgaon": 9228,
+      "gurugram": 9088,
+      "hyderabad ": 9041,
+      "Hyd": 9035
+    },
+    "clean_distinct_cities": 4,
+    "clean_breakdown_raw_rows": {
+      "Bengaluru": 115003,
+      "Mumbai": 104103,
+      "Gurugram": 60956,
+      "Hyderabad": 60187
+    }
+  },
+  "refunds": {
+    "raw_refund_rows": 10128,
+    "deduped_refund_rows": 10005,
+    "orphan_refunds": 0,
+    "full_refunds": 66,
+    "partial_refunds": 9939,
+    "over_gmv_refunds": 0,
+    "lag_minutes_exact": 360.0,
+    "total_refund_gmv": 3374553.45
+  },
+  "final_counts": {
+    "after_dedup": 336547,
+    "after_removing_test": 335647,
+    "cancelled_orders_clean": 8661,
+    "refund_rows_linked": 10005,
+    "delivered_orders_clean_16w": 316981,
+    "delivered_pre_launch_w1_w8": 143255,
+    "delivered_since_launch_w9_w16": 173726,
+    "delivered_night_since_launch": 29343,
+    "delivered_day_since_launch": 144383,
+    "store_nights_total": 896,
+    "store_nights_zero_orders": 0,
+    "date_min_ist": "2026-08-03 06:00:31",
+    "date_max_ist": "2026-11-22 23:59:33"
+  }
+}
